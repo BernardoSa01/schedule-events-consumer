@@ -1,0 +1,13 @@
+package com.example.schedule_events_consumer;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ScheduleEventsConsumerApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
